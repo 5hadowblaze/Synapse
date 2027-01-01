@@ -98,7 +98,7 @@ async function seedVision(sessionId) {
     await setDoc(doc(db, 'sessions', sessionId, 'trials', id, 'gaze', 'window'), gaze)
   }
 
-  console.log(`Seeded sessions/${sessionId} (visionPvt) with ${trials.length} trials`)
+  console.log(`Seeded demo session (visionPvt) with ${trials.length} trials`)
 }
 
 async function seedKinetic(sessionId) {
@@ -158,7 +158,7 @@ async function seedKinetic(sessionId) {
     await setDoc(doc(db, 'sessions', sessionId, 'trials', String(trial.index)), trial)
   }
 
-  console.log(`Seeded sessions/${sessionId} (kineticClock) with ${trials.length} trials`)
+  console.log(`Seeded demo session (kineticClock) with ${trials.length} trials`)
 }
 
 await seedVision(VISION_ID)
